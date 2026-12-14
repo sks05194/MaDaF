@@ -1,6 +1,6 @@
 {
     "schemaVersion":  1,
-    "version":  "0.41.2",
+    "version":  "0.42.0",
     "runtime":  "win-x64",
     "files":  [
                   {
@@ -681,17 +681,17 @@
                   {
                       "path":  "MaDaF.deps.json",
                       "size":  37594,
-                      "sha256":  "DA7FB80BFCE378AC4105E422910B96C91C67E7423B84F0184A6AA7D1B7C53AF8"
+                      "sha256":  "7746FFF130D20C9FF307BF242275BD6ADCB678B3067A6CA574AC0ED52FDD2F75"
                   },
                   {
                       "path":  "MaDaF.dll",
-                      "size":  1204224,
-                      "sha256":  "7A2D44767B9C06C8DC5E5DD71BF0FB4D7212652046FE8BF52EA637E8E3618809"
+                      "size":  1245696,
+                      "sha256":  "B834D93B689C602D1413303FF30F9E9ACEC6240508A9D501E53A56DC69B4C4C8"
                   },
                   {
                       "path":  "MaDaF.exe",
                       "size":  251392,
-                      "sha256":  "53505776E864EC2A703942848BCBEE026D6BD06625C888E480ACE53B33176078"
+                      "sha256":  "0F39514B44B5CCA55C0B239A955E1448E49FEFEA09006B64FE2EE75536563D4C"
                   },
                   {
                       "path":  "MaDaF.runtimeconfig.json",
